@@ -18,12 +18,12 @@ a tool for creating Atari tapes
 * Simple, easy to use user interface with easy access to the recently selected tape images
 * Support for both standard records (FUJI, baud, data, fsk) and turbo records (pwms, pwmc, pwmd,
   pwml)
+* Goldies archive. Quick access to tape images of popular games from the past.
 * You can pause the playback and resume from any tape image chunk
 * The signal is generated on-the-fly (no temporary wave files are needed)
 * Displays animated cassette during playback
 * Full support for landscape screen format and live screen rotation and color scheme changes 
-* Goldies archive. Quick access to tape images of popular games from the past. 
-
+ 
 ## Quick Start
 
 You need an 8-bit Atari computer, data recorder, cassette adapter, and a smartphone running Android.
@@ -64,7 +64,3 @@ At least Android 12.0 (API 31) is required to run the most recent version
 
 * Read only access to storage
 * Wake lock (to prevent the device from sleeping when playing back)
-
-### Goldies
-
-* The Goldies archive is downloaded from https://baktra.wz.cz/packages/goldies.zip
